@@ -93,43 +93,70 @@ body { background: var(--paper); }
 .music-control.is-playing{background:#84243e;color:#fff7e9}
 .opening-stage{height:100svh;min-height:100svh;overflow:hidden}
 
-/* Final scroll indicator fix */
+
+/* FINAL SCROLL INDICATOR — centered, larger and visible */
 .opening-scroll {
   position: absolute !important;
   left: 50% !important;
   right: auto !important;
-  bottom: max(30px, env(safe-area-inset-bottom)) !important;
+  bottom: max(38px, env(safe-area-inset-bottom)) !important;
+
   width: max-content !important;
-  transform: translateX(-50%) !important;
   display: block !important;
-  visibility: visible !important;
-  opacity: 1 !important;
-  background: transparent !important;
-  border: none !important;
-  box-shadow: none !important;
-  padding: 10px 15px !important;
-  color: #fff !important;
-  font: 12px Marcellus, serif !important;
-  letter-spacing: 0.22em !important;
-  text-shadow: 0 2px 8px #000 !important;
-  white-space: nowrap !important;
+  padding: 12px 20px !important;
+  margin: 0 !important;
+
+  transform: translateX(-50%) !important;
   animation: none !important;
-  z-index: 30 !important;
+
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+
+  color: #fff8e9 !important;
+  font: 16px Marcellus, Georgia, serif !important;
+  letter-spacing: 0.28em !important;
+  text-align: center !important;
+  white-space: nowrap !important;
+
+  text-shadow:
+    0 1px 3px #000,
+    0 0 12px #f1d59a,
+    0 0 22px #d5b36b !important;
+
+  opacity: 1 !important;
+  visibility: visible !important;
+  z-index: 100 !important;
   pointer-events: auto !important;
 }
 
 .opening-scroll span {
   display: block !important;
-  margin-top: 8px !important;
+  margin-top: 12px !important;
+
   color: #f3d99f !important;
-  font: 26px/1 Georgia, serif !important;
-  animation: gentleArrow 1.5s ease-in-out infinite !important;
+  font: 38px/1 Georgia, serif !important;
+  letter-spacing: 0 !important;
+
+  text-shadow:
+    0 2px 5px #000,
+    0 0 14px #f3d99f,
+    0 0 25px #d5bd8c !important;
+
+  animation: scrollArrowDown 1.4s ease-in-out infinite !important;
 }
 
-@keyframes gentleArrow {
-  0%, 100% { translate: 0 0; opacity: 0.7; }
-  50% { translate: 0 6px; opacity: 1; }
+@keyframes scrollArrowDown {
+  0%, 100% {
+    translate: 0 0;
+    opacity: 0.75;
+  }
+  50% {
+    translate: 0 8px;
+    opacity: 1;
+  }
 }
+
 
 .opening-play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);border:1px solid #fff9;border-radius:30px;padding:13px 22px;background:#81233dcc;color:white;font:10px Marcellus,serif;letter-spacing:.1em}
 .parents-section{height:100svh;min-height:100svh;padding:0;overflow:hidden;background:#171b17}
