@@ -931,3 +931,54 @@ html, body { background: #f7f3ea; }
   .blessings-card { padding: 36px 17px 29px; }
 }
 
+
+
+/* Updated opening scroll cue: readable text and one gentle arrow */
+.opening-scroll {
+  position: absolute !important;
+  left: 50% !important;
+  right: auto !important;
+  bottom: clamp(110px, 12vh, 190px) !important;
+  width: max-content !important;
+  padding: 10px 18px !important;
+  margin: 0 !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  gap: 7px !important;
+  transform: translateX(-50%) !important;
+  animation: none !important;
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  color: #fff4dc !important;
+  font-family: Marcellus, Georgia, serif !important;
+  font-size: 15px !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.16em !important;
+  text-align: center !important;
+  white-space: nowrap !important;
+  text-shadow: 0 2px 5px rgba(0,0,0,.85), 0 0 12px rgba(255,225,170,.65) !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+  z-index: 100 !important;
+  cursor: pointer !important;
+  pointer-events: auto !important;
+}
+
+.opening-scroll span {
+  display: block !important;
+  color: #f4d69a !important;
+  font-family: Georgia, serif !important;
+  font-size: 34px !important;
+  font-weight: normal !important;
+  line-height: 1 !important;
+  letter-spacing: 0 !important;
+  text-shadow: 0 2px 5px rgba(0,0,0,.8), 0 0 12px rgba(244,214,154,.8) !important;
+  animation: scrollArrowDown 1.5s ease-in-out infinite !important;
+}
+
+@keyframes scrollArrowDown {
+  0%, 100% { translate: 0 0; opacity: .8; }
+  50% { translate: 0 6px; opacity: 1; }
+}
